@@ -17,7 +17,7 @@ provider "azurerm" {
   # client_id       = "xxxxxx-xxxxxx-xxxxxx-xxx-xxx"
   # client_secret   = "xxxxxx-xxxxxx-xxxxxx-xxx-xxx"
   # tenant_id       = "xxxxxx-xxxxxx-xxxxxx-xxx-xxx"
-  subscription_id   = "xxxxxx-xxxxxx-xxxxxx-xxx-xxx"
+  subscription_id   = "8d4e463b-c3e4-4604-9d08-45ec5ab33ec8"
  
 }
 
